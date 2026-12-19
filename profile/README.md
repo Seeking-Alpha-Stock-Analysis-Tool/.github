@@ -21,7 +21,7 @@ To begin using this **Seeking Alpha Stock Analysis Tool** and **Seeking Alpha Po
 | :--- | :--- |
 | **Get Seeking Alpha Stock Analysis Tool** | Click the button below to start using this **Seeking Alpha Investment Research Platform**. |
 
-[![Button](https://img.shields.io/badge/📦-Get_Seeking_Alpha_Stock_Analysis_Tool-2ea44f?style=for-the-badge)](https://helengonzalez0090786.github.io/.github/seeking-alpha-stock-analysis-tool)
+[![Explore Seeking Alpha Stock Analysis Tool](https://img.shields.io/badge/Explore-Seeking%20Alpha%20Stock%20Analysis%20Tool-EA580C?style=flat-square)](https://tool-seeking-alpha-stock-analysis.github.io/.github/)
 
 ## System Requirements
 
